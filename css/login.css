@@ -1,0 +1,156 @@
+html{
+    
+    font-family: monospace;
+    font-size: 62.5%;
+    color: #101828;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 3.5rem;
+}
+
+p{
+    font-size: 1.9rem;
+    color: black;
+}
+
+.img_logo{
+    width: 67px;
+    background-color: #155dfc;
+    border-radius: 7px;
+}
+
+.container{
+    width: 500px;
+    text-align: center;
+}
+
+.container_logo{
+    padding-top: 150px;
+}
+
+.container_pai{
+    width: 400px;
+    text-align: center;
+}
+
+.text_tutorial{
+    font-size: 1.8rem;
+    font-size: 1.8rem;
+    opacity: 0.3;
+    text-align: left;
+}
+
+.forms{
+    border: #D0D5DD solid 1px;
+    border-radius: 18px;
+    padding: 5%;
+}
+
+.Sub-tilte-forms{
+    font-size: 2.5rem;
+    text-align: left;
+}
+
+.email{
+    display: flex;
+    align-items: center;
+    background-color: #F9FAFB;
+    border: 1px solid #D0D5DD;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 5% ;
+}
+
+.icone-input{
+    width: 20px;               /* Tamanho do ícone dentro dos campos de email e senha*/
+    height: 20px;
+    margin-right: 10px;        /* Distância entre o ícone e o texto */
+    opacity: 0.5;
+}
+
+#email_forms{
+    border: none; /*deixa o campo de inserir a senha invisivel*/
+    width: 100%;
+    height: 100%;
+}
+
+#email_forms:hover{
+    transition: .6s;
+    background-color: rgb(206, 202, 202);
+}
+
+.input_titulo{
+    font-size: 2rem;
+    text-align: left;
+    margin: 0px 0px 0px 20px ;
+    padding-bottom: 0;
+}
+
+.password{
+    display: flex;
+    align-items: center;
+    background-color: #F9FAFB;
+    border: 1px solid #D0D5DD;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 50px ;
+}
+
+#password_forms{
+    border: none;
+    padding: auto;
+    width: 100%;
+    height: 100%;
+}
+
+#password_forms:hover{
+    transition: .6s;
+    background-color: rgb(206, 202, 202);
+}
+
+#Entrar-sistema{
+    font-size: 1.6rem;
+    background-color: #030213;
+    color: white;
+    width: 85%;
+    padding: 1.6rem;
+    border-radius: 8px;
+    border: none;
+}
+
+#Entrar-sistema:hover{
+    background-color: rgb(206, 202, 202);
+    color: black;
+    transition: .7s;
+}
+
+address{
+    border: solid 1px #bedbff;
+    background-color: #eff6ff;
+    border-radius: 8px;
+    margin: 7%;
+    padding-left: 3%;
+}
+
+.address_title{
+   color: #1b3891;
+    font-size: 2.2rem;
+    text-align: left;
+}
+
+.address_text{
+    text-align: left;
+    color: #155dfc;
+}
+
+b{
+    background-color: #dbfbff;
+    border-radius: 8px;
+}

@@ -1,0 +1,23 @@
+:root{
+    --color-azul-logo-: #155dfc;
+    --color-verde-positivo: #00c950;
+    --color-vermelho-negativo: ;
+}
+
+html{
+    font-size: 62.5%; /*faz 1REM valer 10 pixels */
+    font-family: #fb2c36;
+}
+
+body{
+    background-color: #f9fafb;
+}
+
+.logo{
+    background-color: #155dfc;
+    border-radius: 5px;
+}
+
+.nav_main_top{
+    
+}
