@@ -1,23 +1,110 @@
 :root{
     --color-azul-logo-: #155dfc;
     --color-verde-positivo: #00c950;
-    --color-vermelho-negativo: ;
+    --color-vermelho-negativo: #fb2c36;
+    --cor-texto-principal: #111827;
+    --cor-texto-secundario: #6b7280;
+    --cor-borda: #e5e7eb;
 }
 
 html{
     font-size: 62.5%; /*faz 1REM valer 10 pixels */
-    font-family: #fb2c36;
+    font-family: monospace;
 }
 
 body{
     background-color: #f9fafb;
-}
-
-.logo{
-    background-color: #155dfc;
-    border-radius: 5px;
+    margin: 0;
 }
 
 .nav_main_top{
-    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:var(--cor-borda) 1px solid ;
+    padding: 1.5rem 3rem;
+    background-color: white;
+}
+
+.nav-esquerda{
+    display: flex;
+    align-items: center;
+    gap: 1.9rem;
+}
+
+.logo{
+    background-color: var(--color-azul-logo-);
+    border-radius: 8px;
+    padding: .5rem;
+    box-sizing: border-box;
+}
+
+.textos-nav {
+    display: flex;
+    flex-direction: column; /* Coloca o título em cima do subtítulo */
+    gap: 0.2rem;
+}
+
+.title_nav_main_top{
+    margin: 0;
+    font-size: 1.8rem;
+    color: var(--cor-texto-principal);
+}
+
+.subTitle-nav_main_top {
+    margin: 0;
+    font-size: 1.3rem;
+    color: var(--cor-texto-secundario);
+    font-weight: normal;
+}
+
+.nav-direita{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.user, .sair{
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .8rem 1.6rem;
+    border-radius: 0.8rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: var(--cor-borda) 0.8px solid;
+}
+
+.user {
+    background-color: #f3f4f6;
+    color: var(--cor-texto-principal);
+}
+
+.sair {
+    background-color: white;
+    color: var(--cor-texto-principal);
+}
+
+.sair:hover{
+    background-color: #6b7280;
+}
+
+.user:hover{
+    background-color: #6b7280;
+}
+
+.user img, .sair img {
+    width: 1.6rem;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.logo{
+    width:3.6rem ;
 }
